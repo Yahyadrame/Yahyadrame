@@ -1,37 +1,37 @@
-# Hello, I'm Yaya.
+<p align="center"><img src="assets/banner.png" width="100%" alt="Yaya Drame, full-stack developer, Ziguinchor, Senegal" /></p>
 
-I'm a developer from Senegal. I was born in Joal-Fadiouth, and I'm now finishing a Master's in Software Engineering in Ziguinchor.
+<p align="center">
+  <a href="https://yhd.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-yhd.is--a.dev-e5a855?style=flat-square&labelColor=101c26" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/yaya-drame-8340582b2/"><img src="https://img.shields.io/badge/LinkedIn-Yaya_Drame-e5a855?style=flat-square&labelColor=101c26" alt="LinkedIn" /></a>
+  <a href="mailto:drameyaya2002@gmail.com"><img src="https://img.shields.io/badge/Email-Write_to_me-e5a855?style=flat-square&labelColor=101c26&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-What I enjoy most is seeing something I wrote actually being used. That means I care about the whole thing: the database, the API, the screen, and getting it online.
+## About me
 
-## Right now
+I'm a developer from Senegal, finishing a Master's in Software Engineering at Université Assane Seck de Ziguinchor.
 
-Most of my time goes into [Finavators](https://www.finavators.com), which I build with one other developer. It helps small businesses keep track of their sales, stock and cash without juggling notebooks and spreadsheets, and they can ask it questions in French. The code is private, but you can see the product online. It runs on Next.js, NestJS and PostgreSQL.
+What I enjoy most is seeing something I wrote actually being used, so I care about the whole path: the database, the API, the screen, and getting it online. I like Linux, and I'm getting more and more curious about AI.
 
-I'm also looking for a remote full-stack job, in a team where I can learn from people who have more experience than me.
+Right now I'm looking for a remote full-stack job, in a team where I can learn from people with more experience than me.
+
+## Projects
+
+<a href="https://www.finavators.com"><img src="assets/finavators.png" width="100%" alt="Finavators: sales, stock, cash and finances for small businesses" /></a>
+
+<p>
+  <a href="https://github.com/Yahyadrame/microservice-project"><img src="assets/microservices.png" width="49%" alt="Microservices platform with Spring Cloud, gRPC, GraphQL and Angular" /></a>
+  <a href="https://github.com/Yahyadrame/gestion_voyage"><img src="assets/study-trips.png" width="49%" alt="Study trip management with Spring Boot, Angular and MySQL" /></a>
+</p>
 
 ## What I work with
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" height="40" alt="Java" title="Java" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" title="Next.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="40" height="40" alt="Angular" title="Angular" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;
-</p>
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" width="40" height="40" alt="NestJS" title="NestJS" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="40" height="40" alt="Spring" title="Spring" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" title="MySQL" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" />&nbsp;&nbsp;
-</p>
+<table>
+<tr><td><b>Languages</b></td><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" height="36" alt="Java" title="Java" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="36" height="36" alt="C" title="C" />&nbsp;</td></tr>
+<tr><td><b>Front end</b></td><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="36" height="36" alt="Angular" title="Angular" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="36" height="36" alt="React" title="React" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js" title="Next.js" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;</td></tr>
+<tr><td><b>Back end</b></td><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="36" height="36" alt="Spring" title="Spring" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" width="36" height="36" alt="NestJS" title="NestJS" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="36" height="36" alt="Express" title="Express" />&nbsp;</td></tr>
+<tr><td><b>Data and tools</b></td><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="36" height="36" alt="MySQL" title="MySQL" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="MongoDB" title="MongoDB" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="36" height="36" alt="SQLite" title="SQLite" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="36" height="36" alt="Docker" title="Docker" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="36" height="36" alt="Linux" title="Linux" />&nbsp;</td></tr>
+</table>
 
-## Say hi
+## Languages I speak
 
-I speak Wolof and French, and my English is getting there. Write to me at [drameyaya2002@gmail.com](mailto:drameyaya2002@gmail.com) or have a look at [my portfolio](https://yhd.is-a.dev).
+Wolof (native), French (fluent), English (intermediate, and working on it).
