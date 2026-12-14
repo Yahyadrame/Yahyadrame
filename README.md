@@ -1,26 +1,37 @@
-# Hi, I'm Yaya 👋
+# Hello, I'm Yaya.
 
-I'm a full-stack developer from Senegal, finishing a Master's in Software Engineering in Ziguinchor. I like taking an idea all the way: database, API, interface, and then putting it online where people can use it.
+I'm a developer from Senegal. I grew up in Joal-Fadiouth, and I'm now finishing a Master's in Software Engineering in Ziguinchor.
 
-- 🔨 **Working on:** [Finavators](https://www.finavators.com), with one other developer
-- 🧠 **Curious about:** AI and distributed systems
-- 🤝 **Looking for:** a remote full-stack role where I can ship and keep learning
-- 🗣️ **I speak:** Wolof, French, and intermediate English
-- 📫 **Reach me:** [drameyaya2002@gmail.com](mailto:drameyaya2002@gmail.com) · [yhd.is-a.dev](https://yhd.is-a.dev)
+What I enjoy most is seeing something I wrote actually being used. That means I care about the whole thing: the database, the API, the screen, and getting it online.
 
-## What I've been building
+## Right now
 
-**[Finavators (GPME-MT)](https://www.finavators.com)** is a management tool for small businesses in Africa. An owner can follow sales, stock, cash and finances in one place, and ask questions to an assistant in French.
+Most of my time goes into [Finavators](https://www.finavators.com), which I build with one other developer. It helps small businesses keep track of their sales, stock and cash without juggling notebooks and spreadsheets, and they can ask it questions in French. The code is private, but you can see the product online. It runs on Next.js, NestJS and PostgreSQL.
 
-There are two of us on it. The code is private, but the product is online.
+I'm also looking for a remote full-stack job, in a team where I can learn from people who have more experience than me.
 
-`Next.js` `NestJS` `PostgreSQL`
-
-## Tools I work with
+## What I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,java,nextjs,react,angular,tailwind" alt="TypeScript, JavaScript, Java, Next.js, React, Angular, Tailwind CSS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" height="40" alt="Java" title="Java" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" title="Next.js" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="40" height="40" alt="Angular" title="Angular" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=nestjs,spring,nodejs,postgres,mysql,mongodb,docker,git" alt="NestJS, Spring Boot, Node.js, PostgreSQL, MySQL, MongoDB, Docker, Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" width="40" height="40" alt="NestJS" title="NestJS" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="40" height="40" alt="Spring" title="Spring" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" title="MySQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" />&nbsp;&nbsp;
 </p>
+
+## Say hi
+
+I speak Wolof and French, and my English is getting there. Write to me at [drameyaya2002@gmail.com](mailto:drameyaya2002@gmail.com) or have a look at [my portfolio](https://yhd.is-a.dev).
