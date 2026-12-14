@@ -1,6 +1,6 @@
 # Hello, I'm Yaya.
 
-I'm a developer from Senegal. I grew up in Joal-Fadiouth, and I'm now finishing a Master's in Software Engineering in Ziguinchor.
+I'm a developer from Senegal. I was born in Joal-Fadiouth, and I'm now finishing a Master's in Software Engineering in Ziguinchor.
 
 What I enjoy most is seeing something I wrote actually being used. That means I care about the whole thing: the database, the API, the screen, and getting it online.
 
