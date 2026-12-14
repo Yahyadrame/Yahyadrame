@@ -16,7 +16,7 @@ Right now I'm looking for a remote full-stack job, in a team where I can learn f
 
 ## Projects
 
-<a href="https://www.finavators.com"><img src="assets/finavators.png" width="100%" alt="Finavators: sales, stock, cash and finances for small businesses" /></a>
+<a href="https://www.finavators.com"><img src="assets/finavators.png" width="100%" alt="Finavators, management software for small businesses, built by a team of two" /></a>
 
 <p>
   <a href="https://github.com/Yahyadrame/microservice-project"><img src="assets/microservices.png" width="49%" alt="Microservices platform with Spring Cloud, gRPC, GraphQL and Angular" /></a>
